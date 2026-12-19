@@ -1,4 +1,4 @@
-# I’m Aydan.
+#hi, I’m Aydan.
 
 I like building cool stuff, especially music gear and creative software. Lately I’ve been working on guitar and bass pedals.
 
